@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>NovguGuide.Sdk</RootNamespace>
+    <Description>Клиент Yandex Search API: поиск по изображению.</Description>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+</Project>

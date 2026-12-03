@@ -1,0 +1,104 @@
+:root {
+  --paper: #f4ebe0;
+  --paper-2: #efe3d4;
+  --card: #f8f1e8;
+  --bubble: #fffaf3;
+  --ottis-ink: #2a1c13;
+  --line: #dccbb8;
+  --ink: #3a2a20;
+  --ink-2: #6b574a;
+  --muted: #69584a;
+  --accent: #b8643f;
+  --accent-d: #8f4729;
+  --btn: #a14e30;
+  --btn-d: #823d24;
+  --accent-soft: #ecd3c2;
+  --on-accent: #fff8f1;
+  --desk: #e9dfd2;
+  --danger: #8e2f1d;
+  --danger-line: #c98f80;
+  --ok: #4f6b3c;
+  --ok-line: #7f9a6a;
+  --tradition-bg: #e7dcef;
+  --tradition-ink: #5d4a75;
+  --hypothesis-bg: #f1e3c4;
+  --hypothesis-ink: #7a5a1c;
+  --ph-a: #c9b392;
+  --ph-b: #9c7f5c;
+  --ph-ink: #fbf6ee;
+  --pin-ink: #3a2a20;
+  --pin-selected: #ecd3c2;
+  --backdrop: rgba(58, 42, 32, .28);
+  --toast-act: #f1c9b0;
+  --birch-opacity: .075;
+  color-scheme: light;
+
+  --font-text: "PT Sans", system-ui, sans-serif;
+  --font-head: "Lora", Georgia, serif;
+  --font-logo: "Cormorant Garamond", Georgia, serif;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+
+  --fs-cap: 12px;    --lh-cap: 16px;
+  --fs-small: 14px;  --lh-small: 20px;
+  --fs-body: 16px;   --lh-body: 24px;
+  --fs-sub: 18px;    --lh-sub: 24px;
+  --fs-title: 22px;  --lh-title: 28px;
+  --fs-big: 28px;    --lh-big: 32px;
+
+  --r-s: 8px;
+  --r: 16px;
+  --r-pill: 999px;
+  --shadow: 0 2px 0 rgba(90, 60, 40, .05), 0 10px 24px -14px rgba(90, 60, 40, .35);
+  --shadow-up: 0 -8px 24px -14px rgba(90, 60, 40, .45);
+
+  --col: 440px;
+  --gutter: var(--s4);
+  --nav-h: 0px;
+  --foot-h: 112px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+
+}
+
+:root[data-theme="dark"] {
+  --paper: #221b16;
+  --paper-2: #2f261f;
+  --card: #2b231d;
+  --bubble: #362c24;
+  --ottis-ink: #d7d9d0;
+  --line: #4d3e31;
+  --ink: #f1e6d8;
+  --ink-2: #d0bfac;
+  --muted: #ad9884;
+  --accent: #d4825a;
+  --accent-d: #eca986;
+  --btn: #ad5534;
+  --btn-d: #7c361d;
+  --accent-soft: #4a3226;
+  --on-accent: #fff8f1;
+  --desk: #15100c;
+  --danger: #f0a08e;
+  --danger-line: #8a4a3d;
+  --ok: #abc991;
+  --ok-line: #5f7a4b;
+  --tradition-bg: #3c3149;
+  --tradition-ink: #dccbf0;
+  --hypothesis-bg: #45381d;
+  --hypothesis-ink: #eed9a3;
+  --ph-a: #6d5943;
+  --ph-b: #463627;
+  --backdrop: rgba(0, 0, 0, .55);
+  --toast-act: #8a3f22;
+  --shadow: 0 10px 24px -14px rgba(0, 0, 0, .7);
+  --shadow-up: 0 -8px 24px -14px rgba(0, 0, 0, .75);
+  --birch-opacity: .06;
+  color-scheme: dark;
+}
+
+:root[data-theme="dark"] .ottis img { filter: invert(.9) sepia(.25); }
+:root[data-theme="dark"] .sketch { opacity: .6; }

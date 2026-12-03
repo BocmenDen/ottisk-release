@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Ядро AI Guide: DTO, правила, роли LLM, провайдеры (реальные и mock). Без ASP.NET и без MAUI. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NovguGuide.Guide</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="SkiaSharp" Version="3.116.1" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="10.0.14" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.14" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.14" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\NovguGuide.Sdk\NovguGuide.Sdk.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Демонстрационные данные mock-режима: копируются рядом со сборкой для разработки и тестов, в публикацию не входят. -->
+    <None Include="Fixtures\**\*.json;Fixtures\**\*.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Never" LinkBase="Fixtures" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,21 @@
+import './lib/freshStart';
+import { render } from 'preact';
+import './styles/tokens.css';
+import './styles/birch.css';
+import './styles/base.css';
+import './styles/components.css';
+import './styles/screens.css';
+import './styles/story.css';
+import './styles/route.css';
+import './styles/library.css';
+import { App } from './app';
+import { loadSchema } from './state/profile';
+import './state/pwa';
+import './state/theme';
+import { startUpdates } from './state/update';
+import { initI18n } from './i18n';
+
+initI18n();
+render(<App />, document.getElementById('app')!);
+loadSchema();
+if (import.meta.env.PROD) startUpdates();

@@ -1,0 +1,10 @@
+global using Microsoft.Extensions.Logging;
+global using NovguGuide.Guide.Contracts;
+global using NovguGuide.Guide.Providers;
+global using NovguGuide.Guide.Api;
+global using NovguGuide.Guide.Language;
+global using NovguGuide.Guide.Photos;
+global using NovguGuide.Guide.Places;
+global using NovguGuide.Guide.Recognition;
+global using NovguGuide.Guide.Routes;
+global using NovguGuide.Guide.Story;
